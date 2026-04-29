@@ -64,6 +64,11 @@ namespace CampusCompetitionSystem.Core.Entities
         public int Status { get; set; } = (int)WorkStatus.Draft;
 
         /// <summary>
+        /// 归档前的状态（用于取消归档时恢复）
+        /// </summary>
+        public int? StatusBeforeArchive { get; set; }
+
+        /// <summary>
         /// 提交时间
         /// </summary>
         public DateTime? SubmittedAt { get; set; }
